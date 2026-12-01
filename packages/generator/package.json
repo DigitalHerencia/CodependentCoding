@@ -21,6 +21,6 @@
   },
   "dependencies": {
     "zod": "4.6.7",
-    "prettier": "3.9.10"
+    "prettier": "3.10.1"
   }
 }
